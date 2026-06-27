@@ -1,0 +1,79 @@
+.container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title {
+    margin: 0;
+    color: #b6b6b6;
+}
+
+.addButton {
+    padding: 10px 15px;
+    background-color: #0070f3;
+    color: #C9D9ECFF;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.divider {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px solid #C9D9ECFF;
+}
+
+.emptyText {
+    color: #b6b6b6;
+    font-style: italic;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid #b6b6b6;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #c9d9ec;
+}
+
+.cardTitle {
+    margin: 0 0 10px 0;
+    font-size: 19.2px;
+    color: #25255b;
+}
+
+.cardYear {
+    margin: 5px 0;
+    color: #252525;
+    font-size: 15px;
+}
+
+.cardPrice {
+    margin: 5px 0;
+    font-weight: bold;
+    color: #0070f3;
+}
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
