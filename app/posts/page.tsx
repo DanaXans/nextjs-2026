@@ -4,7 +4,6 @@ interface Post {
     id: number;
     title: string;
 }
-
 export default async function PostsPage() {
     const res = await fetch('https://jsonplaceholder.typicode.com/posts');
     const posts: Post[] = await res.json();
